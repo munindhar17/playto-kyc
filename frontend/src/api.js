@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: '/api/v1',
+  baseURL: 'https://playto-kyc-ynnd.onrender.com/api/v1',
 })
 
 api.interceptors.request.use((config) => {
